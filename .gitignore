@@ -1,0 +1,14 @@
+# uv / Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private participant data — do NOT commit
+Data/
+
+# Outputs
+outputs/
+
+# OS
+.DS_Store

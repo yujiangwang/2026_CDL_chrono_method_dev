@@ -1,0 +1,14 @@
+[project]
+name = "2026-cdl-chrono-method-dev"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "alphacsc>=0.4.1",
+    "jupyterlab>=4.5.7",
+    "matplotlib>=3.10.9",
+    "mne>=1.12.1",
+    "numpy<2",
+    "pandas>=3.0.3",
+    "pyarrow>=24.0.0",
+    "scipy>=1.17.1",
+]
